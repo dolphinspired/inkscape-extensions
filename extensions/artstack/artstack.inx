@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<inkscape-extension xmlns="http://www.inkscape.org/namespace/inkscape/extension">
+  <name>Make Red Extension</name>
+  <id>org.inkscape.dolphinspired.artstack</id>
+  <effect>
+    <object-type>all</object-type>
+    <effects-menu>
+      <submenu name="Artstack"/>
+    </effects-menu>
+  </effect>
+  <script>
+    <command location="inx" interpreter="python">commands/drop_into_group.py</command>
+    <command location="inx" interpreter="python">commands/fillstroke_create.py</command>
+    <command location="inx" interpreter="python">commands/fillstroke_split.py</command>
+    <command location="inx" interpreter="python">commands/fillstroke_update.py</command>
+    <command location="inx" interpreter="python">commands/text_content_from_label.py</command>
+    <command location="inx" interpreter="python">commands/text_label_from_content.py</command>
+  </script>
+</inkscape-extension>
